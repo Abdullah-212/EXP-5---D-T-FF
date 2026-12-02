@@ -1,4 +1,4 @@
-# EXP-5-DFF-TFF
+<img width="1600" height="900" alt="EXP NO 5" src="https://github.com/user-attachments/assets/9caa5240-9024-4c8c-abc6-d7964ae36fbe" /># EXP-5-DFF-TFF
 # Design and Verification of D Flip-Flop and T Flip-Flop
 ## Aim
 To design and verify a D Flip-Flop and a T Flip-Flop using Verilog HDL, and to observe their behaviour using a testbench and VCD waveform.
@@ -78,6 +78,8 @@ Q(next) = T ⊕ Q   (T Flip-Flop)
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis, matching the expected truth table.
 
 **## Output**
+
+<img width="1600" height="900" alt="EXP NO 5" src="https://github.com/user-attachments/assets/2d9f59d8-ca7d-482e-b7e6-4cb9c937bf9e" />
 
 
 ## Viva-Voce Questions
